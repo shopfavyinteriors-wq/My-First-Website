@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Favorite Hobby</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f1ea;
+    color: #333;
+  }
+
+  header {
+    background-color: #2f4858;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  nav a {
+    color: #f4f1ea;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #ffb703;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #2f4858;
+    object-fit: cover;
+  }
+
+  .hero p {
+    max-width: 500px;
+    margin: 20px auto 0;
+    line-height: 1.6;
+  }
+
+  main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .card h3 {
+    color: #2f4858;
+    margin-bottom: 10px;
+  }
+
+  footer {
+    background-color: #2f4858;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>My Favorite Hobby: Photography</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gear">Gear</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="edbritish_logo.avif" alt="Camera photo placeholder">
+    <p>I've been taking photos since I was 12 years old. There's something magical
+    about freezing a single moment in time forever. This page is about my journey
+    as a photographer.</p>
+  </section>
+
+  <main id="about" style="background-color: pink;">
+    <h2 style="text-align:center; margin-bottom: 20px; color:#2f4858;">Why I Love It</h2>
+    <div class="cards" style="background-color: purple;">
+      <div class="card">
+        <h3>Creativity</h3>
+        <p>Every photo is a chance to see the world differently.</p>
+      </div>
+      <div class="card">
+        <h3>Adventure</h3>
+        <p>It gets me outside exploring new places.</p>
+      </div>
+      <div class="card">
+        <h3>Memories</h3>
+        <p>I get to capture moments that would otherwise be forgotten.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Hobby Page. Built with HTML &amp; CSS.</p>
+  </footer>
+
+</body>
+</html>
